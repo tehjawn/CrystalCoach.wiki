@@ -1,1 +1,1 @@
-# Welcome to the CrystalCoach wiki!
+[CrystalCoach Taiga Project](https://tree.taiga.io/project/tehjawn-crystalcoach/) : Contains all relevant project information on CrystalCoach
